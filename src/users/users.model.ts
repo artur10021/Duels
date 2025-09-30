@@ -7,6 +7,7 @@ import {
   AutoIncrement,
   AllowNull,
   Unique,
+  Index,
 } from 'sequelize-typescript';
 import type {
   InferAttributes,
@@ -34,6 +35,7 @@ export class User extends Model<
   @Column(DataType.STRING)
   declare email?: string;
 
+  @Index('idx_users_total_points')
   @Column({ type: DataType.INTEGER, defaultValue: 0 })
   declare totalPoints: CreationOptional<number>;
 }

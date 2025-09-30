@@ -5,5 +5,5 @@ export class DuelUserDto {
   firstUserId: number;
 
   @IsNumber()
-  secondUserId?: number;
+  secondUserId: number;
 }
